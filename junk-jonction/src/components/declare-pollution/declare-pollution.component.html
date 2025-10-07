@@ -1,0 +1,10 @@
+<div class="w-1/2 mx-auto">
+  @if(!isFormSubmitted){
+  <app-pollution-form
+    formTitle="Déclarer une pollution"
+    (submitForm)="onFormSubmit($event)"
+  ></app-pollution-form>
+  } @else {
+  <app-pollution-recap [pollutionData]="submittedData"></app-pollution-recap>
+  }
+</div>
