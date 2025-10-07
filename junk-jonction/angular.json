@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "tp02": {
+    "junk-jonction": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -52,10 +52,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "tp02:build:production"
+              "buildTarget": "junk-jonction:build:production"
             },
             "development": {
-              "buildTarget": "tp02:build:development"
+              "buildTarget": "junk-jonction:build:development"
             }
           },
           "defaultConfiguration": "development"
